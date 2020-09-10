@@ -1,5 +1,5 @@
 # Artificial Intelligence
-## Programming Assignment 3 : Genetic Algorithm 
+## Programming Assignment 4 : SAT SOLVER
 
 ### Table of Contents
 1. [How to use](#how-to-use)
