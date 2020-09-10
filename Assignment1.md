@@ -1,4 +1,4 @@
-## Artificial Intelligence 
+# Artificial Intelligence 
 ## Programming Assignment1 :  DFS, BFS, DFID
 
 ### How to use
